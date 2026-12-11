@@ -8,4 +8,5 @@ Flask web app jo UPI ID se payment QR banata hai. QR download bhi kar sakte ho.
 3. Browser mein http://127.0.0.1:5000 kholo
 
 ## Deploy
-Is repo ko Vercel par import karo.
+
+qr-code-generator-sigma-roan.vercel.app
